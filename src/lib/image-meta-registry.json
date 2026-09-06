@@ -650,10 +650,18 @@
     "attribution": "Englewood Public Library"
   },
   "rose_mall_80s90s_1": {
+    "id": "c083584b-0531-49b7-a549-58a89d247a03",
     "src": "https://res.cloudinary.com/jdg-main/image/upload/v1716962804/ccp-website/rose-mall/rose-mall-80s90s-1_rsnpr0.jpg",
-    "alt": "Rose Mall as seen post-renovation in the mid-1980s.",
     "caption": "Rose Mall as seen post-renovation in the mid-1980s.",
-    "attribution": "Englewood Public Library"
+    "attribution": "Englewood Public Library",
+    "alt": "Rose Mall as seen post-renovation in the mid-1980s.",
+    "title": "",
+    "isApprxDate": false,
+    "showInTimeline": true,
+    "showBackgroundBlur": true,
+    "toolbarJustification": "right",
+    "version": "0.7.1",
+    "date": "1987-10-04"
   },
   "ecc_abandoned_1": {
     "src": "https://res.cloudinary.com/jdg-main/image/upload/v1740171773/ccp-website/save-civic-center/ecc-abandoned-1.jpg",
