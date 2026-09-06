@@ -366,7 +366,7 @@
       "alt": "Grand opening celebrations as May D&F opens in the the former Broadway Southwest space at the southwest end of Rose Mall.",
       "title": "",
       "date": "1987-10-04",
-      "isApprxDate": true,
+      "isApprxDate": false,
       "showBackgroundBlur": true,
       "toolbarJustification": "right",
       "version": "0.7.1"
