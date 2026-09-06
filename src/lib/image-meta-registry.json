@@ -370,6 +370,20 @@
       "showBackgroundBlur": true,
       "toolbarJustification": "right",
       "version": "0.7.1"
+    },
+    "_1994_03_17_Foley_s_abandoned": {
+      "id": "b3baaa89-e112-4dfb-b4b6-a49946418b82",
+      "src": "https://res.cloudinary.com/jdg-main/image/upload/v1788721239/ccp-website/rose-mall/1994-03-17-Foley%27s-abandoned.jpg",
+      "caption": "The former Foley's store at Cinderella City, which is now vacant.",
+      "attribution": "Rocky Mountain News - Steve Groer",
+      "alt": "The former Foley's store at Cinderella City, which is now vacant.",
+      "title": "",
+      "isApprxDate": false,
+      "showInTimeline": true,
+      "showBackgroundBlur": true,
+      "toolbarJustification": "right",
+      "version": "0.7.1",
+      "date": "1994-03-17"
     }
   },
   "demolition": {
