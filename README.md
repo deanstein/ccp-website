@@ -1,6 +1,18 @@
 # Cinderella City Project Website
 A website for the Cinderella City Project, including the history of Cinderella City and latest updates on the project.
 
+# Hosting
+
+This site is hosted on GitHub Pages from this repo. Pushes to `main` build and deploy the site with GitHub Actions.
+
+The default Pages URL `https://deanstein.github.io/ccp-website` redirects to the canonical URL `https://www.cinderellacityproject.com`. 
+
+## Domains
+
+Canonical URL: https://www.cinderellacityproject.com
+
+- `cinderellacityproject.com` is registered at Domain.com. DNS is hosted at Network Solutions and points the domain at GitHub Pages. GitHub Pages redirects the bare domain to `www` and keeps the original path.
+
 # Developing
 
 ### First time install
